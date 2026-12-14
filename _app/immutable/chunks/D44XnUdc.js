@@ -1,0 +1,1 @@
+import{b as a}from"./oT8Vla_C.js";function c(i,n){n===void 0&&(n=i,i=a);for(var t=0,r=n.length-1,f=n[0],o=new Array(r<0?0:r);t<r;)o[t]=i(f,f=n[++t]);return function(e){var h=Math.max(0,Math.min(r-1,Math.floor(e*=r)));return o[h](e-h)}}export{c as p};

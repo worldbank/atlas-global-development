@@ -1,0 +1,1 @@
+import"./BaqbKPK8.js";import{c as o,f as m,d as i}from"./rOYSZrs7.js";import{s as l}from"./B5dmVlQd.js";import"./F_GkRyVc.js";import{L as n}from"./CWPj0GIG.js";function L(s,t){n(s,{get class(){return`mb-1 text-xs text-gray-500 ${t.class??""}`},children:(a,p)=>{var r=o(),e=m(r);l(e,()=>t.children),i(a,r)},$$slots:{default:!0}})}export{L};
